@@ -33,6 +33,13 @@ I design, build, and program autonomous robots and software tools—focusing on 
 
 ---
 
+## 📄 Publications & Defensive Technical Disclosures
+
+* **[A Modular Computer-Vision Architecture for Real-Time Psychomotor Learning: Compute-Offloaded Smart Mirror Tiers, Content-Agnostic Pose Extraction, and Dual-Scale Skeletal Feedback](https://nirvansshah.github.io/papers/modular-computer-vision-psychomotor-learning.html)** — *Nirvan Sagar Shah, Sagar Lalchand Shah* (2026). Zenodo Defensive Publication / Technical Disclosure ([DOI: 10.5281/zenodo.24865202](https://doi.org/10.5281/zenodo.24865202) | [PDF](https://nirvansshah.github.io/papers/modular-computer-vision-psychomotor-learning.pdf)).
+* **[Dual-Environment Countertop and Gas-Stovetop Cleaning Robot](https://nirvansshah.github.io/papers/Dual-Environment%20Countertop%20and%20Gas-Stovetop%20Cleaning%20Robot.html)** — *Nirvan Sagar Shah, Sagar Lalchand Shah* (2026). Zenodo Technical Disclosure ([DOI: 10.5281/zenodo.24838933](https://doi.org/10.5281/zenodo.24838933)).
+
+---
+
 ## 🎓 Education & Affiliations
 
 * **[S. B. Patil Public School](https://www.sbpatilschool.org/)**, Pimpri-Chinchwad, Pune
